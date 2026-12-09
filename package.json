@@ -1,0 +1,12 @@
+{
+  "name": "mvp-haiti-fps-server",
+  "version": "1.0.0",
+  "description": "Servidor online (contas, amigos, esquadra, partidas) para o MVP Haiti FPS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
